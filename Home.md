@@ -118,7 +118,7 @@ Focus has 3 types of sessions: work, short break, and long break.
 
 ![Focus notification](https://ik.imagekit.io/turnupdev/focus-notify_igz_8z0Jnp.png)
 
-Notifications are turned on by default. Set `notify` to `false` in your config file, or use the `--disable-notification` cli option.
+Notifications are turned on by default. Set `notify` to `false` in your config file, or use the `--disable-notification` cli option if you don't want notifications once a session ends.
 
 ## Ambient sounds
 
@@ -141,4 +141,65 @@ $ focus --sound 'university.mp3'
 $ focus --sound 'subway.ogg'
 $ focus --sound 'airplane.wav'
 $ focus --sound 'stadium_noise.flac'
+```
+
+## Statistics & History
+
+```
+$ focus stats
+```
+
+The above command will display your work history for the last 7 days by default. You'll see how many work sessions you completed, how many you abandoned, and how long you focused for overall. It also displays a break down by week, and hour to let you know what times you tend to be productive.
+
+You can change the reporting period through the `--period` or `-p` option. It accepts the following values: today, yesterday, 7days, 14days, 30days, 90days, 180days, 365days, all-time.
+
+```
+$ focus stats -p 'today'
+$ focus stats -p 'all-time'
+```
+
+You can also set a specific time period using the `--start` and `--end` options. The latter defaults to the current day if not specifed. The acceptable formats are shown below:
+
+```
+$ focus stats --start '2021-08-06'
+$ focus stats --start '2021-08-06' --end '2021-08-07'
+$ focus stats --start '2021-07-23 12:00:05 PM' --end '2021-07-29 03:25:00 AM'
+```
+
+### Listing sessions
+
+Use the `--list` option to display a table of your work sessions instead of aggregated statistics. Use the `--period` or `--start` and `--end` option to change the reporting period (defaults to 7 days).
+
+```
+$ focus stats --list --period 'today'
++---+-----------------------+-----------------------+-----------+
+| # |      START DATE       |       END DATE        |  STATUS   |
++---+-----------------------+-----------------------+-----------+
+| 1 | Aug 07, 2021 11:59 PM | Aug 08, 2021 12:00 AM | completed |
+| 2 | Aug 08, 2021 04:31 PM | Aug 08, 2021 04:32 PM | completed |
+| 3 | Aug 08, 2021 04:33 PM | Aug 08, 2021 04:34 PM | abandoned |
+| 4 | Aug 08, 2021 05:56 PM | Aug 08, 2021 05:57 PM | completed |
+| 5 | Aug 08, 2021 05:58 PM | Aug 08, 2021 05:59 PM | completed |
+| 6 | Aug 08, 2021 06:00 PM | Aug 08, 2021 06:01 PM | completed |
+| 7 | Aug 08, 2021 06:02 PM | Aug 08, 2021 06:03 PM | completed |
+| 8 | Aug 08, 2021 06:11 PM |                       | abandoned |
+| 9 | Aug 08, 2021 06:11 PM | Aug 08, 2021 06:11 PM | abandoned |
++---+-----------------------+-----------------------+-----------+
+```
+
+Note that sessions that cross over to a new day will count towards that day's sessions as observed above.
+
+### Deleting sessions
+
+Deleting sessions is done in the same way as `--list` except that `--delete` is used instead. You will be prompted to confirm the deletion before it is carried out.
+
+```
+$ focus stats --delete --start '2021-08-08 06:11:00 PM'
++---+-----------------------+-----------------------+-----------+
+| # |      START DATE       |       END DATE        |  STATUS   |
++---+-----------------------+-----------------------+-----------+
+| 1 | Aug 08, 2021 06:11 PM |                       | abandoned |
+| 2 | Aug 08, 2021 06:11 PM | Aug 08, 2021 06:11 PM | abandoned |
++---+-----------------------+-----------------------+-----------+
+ WARNING  The above sessions will be deleted permanently. Press ENTER to proceed
 ```
