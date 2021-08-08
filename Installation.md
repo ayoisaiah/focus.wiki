@@ -119,5 +119,5 @@ $ go install ./...
 4. Run `focus --version` to see if it worked
 
 ```bash
-Focus --version
+$ focus --version
 ```
