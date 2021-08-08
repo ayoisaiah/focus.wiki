@@ -1,4 +1,18 @@
-# Focus on your task
+<p align="center">
+   <img src="https://ik.imagekit.io/turnupdev/focus-new-logo_Sy07sN3gG.png" width="300" height="300" alt="Focus logo">
+</p>
+
+<p align="center">
+   <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat" alt=""></a>
+   <a href="https://github.com/ayoisaiah/focus/actions"><img src="https://github.com/ayoisaiah/focus/actions/workflows/test.yml/badge.svg" alt="Github Actions"></a>
+   <a href="https://golang.org"><img src="https://img.shields.io/badge/Made%20with-Go-1f425f.svg" alt="made-with-Go"></a>
+   <a href="https://goreportcard.com/report/github.com/ayoisaiah/focus"><img src="https://goreportcard.com/badge/github.com/ayoisaiah/focus" alt="GoReportCard"></a>
+   <a href="https://github.com/ayoisaiah/focus"><img src="https://img.shields.io/github/go-mod/go-version/ayoisaiah/focus.svg" alt="Go.mod version"></a>
+   <a href="https://github.com/ayoisaiah/focus/blob/master/LICENCE"><img src="https://img.shields.io/github/license/ayoisaiah/focus.svg" alt="LICENCE"></a>
+   <a href="https://github.com/ayoisaiah/focus/releases/"><img src="https://img.shields.io/github/release/ayoisaiah/focus.svg" alt="Latest release"></a>
+</p>
+
+<h1 align="center">Focus on your task</h1>
 
 Focus is a cross-platform productivity timer for the command line. It is based on the [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique), a time management method developed by Francesco Cirillo in the late 1980s.
 
@@ -6,20 +20,20 @@ Focus is a cross-platform productivity timer for the command line. It is based o
 
 1. Pick a task you need to accomplish.
 2. Set a timer for 25 minutes and start working without interruptions.
-3. When the timer rings, take a short break or 5 minutes. Do something that is not work related such as stretching or relaxing.
-4. Once you’ve completed four work sessions, you can take a longer 15 minute break.
+3. When the timer rings, take a short break for 5 minutes.
+4. Once you've completed four work sessions, you can take a longer 15 minute break.
 
 ## Main features
 
-- Work and break lengths are customisable.
+- Work and break session lengths are customisable.
 - You can pause and resume work sessions.
+- You can skip break sessions.
 - You can customise the number of sessions before a long break.
 - You can set a maximum number of sessions.
 - Destop notifications are supported on all platforms.
 - You can customise the notification messages.
-- You can skip breaks.
 - Detailed statistics for your work history are provided including charts.
-- Focus provided six built-in ambient sounds that you can play during a session, and you can add your own.
+- Focus provides six built-in ambient sounds that you can play during a session, and you can add your own custom sounds.
 
 ## Screenshots
 
@@ -95,7 +109,7 @@ If you specify a command-line argument while running focus, it will override the
 
 ## Sessions
 
-Focus has 3 types of sessions: work, short break, and long break. 
+Focus has 3 types of sessions: work, short break, and long break.
 
 ### Work sessions
 
