@@ -12,7 +12,7 @@ AUTHOR
     Ayooluwa Isaiah <ayo@freshman.tech>
 
 VERSION
-    v1.0.0
+    v1.1.0
 
 COMMANDS
    resume   Resume a previously interrupted work session
@@ -36,15 +36,15 @@ OPTIONS
     -max, --max-sessions
         The maximum number of work sessions (unlimited by default).
 
-    -d, --disable-notifications
-        Disable the system notification after a session is completed.
-
      --sound
         Play ambient sounds continuously during a session. Default options: coffee_shop, fireplace, rain,
         wind, summer_night, playground.
 
     -sob, --sound-on-break
         Play ambient sounds during a break sessions.
+
+    -d, --disable-notifications
+        Disable the system notification after a session is completed.
 
      --no-color
         Disable coloured output.
