@@ -4,7 +4,16 @@ Focus is written in Go, so you can install it through `go install` (requires Go 
 $ go install github.com/ayoisaiah/focus/cmd/focus@latest
 ```
 
-You can also install it via [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/):
+On Linux, the `libasound2-dev` package is required to compile Focus. Ubuntu or Debian users can
+install it through the command below:
+
+```bash
+$ sudo apt install libasound2-dev
+```
+
+## NPM Package
+
+You can also install Focus via through its [NPM package](https://www.npmjs.com/package/@ayoisaiah/focus):
 
 With `npm`:
 
@@ -23,8 +32,8 @@ $ yarn global add @ayoisaiah/focus
 Download the appropriate deb file for your system architecture from the [releases page](https://github.com/ayoisaiah/focus/releases/):
 
 ```bash
-$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.0.0/focus_1.0.0_linux_amd64.deb # 64-bit
-$ sudo dpkg -i focus_1.0.0_linux_amd64.deb
+$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.1.0/focus_1.1.0_linux_amd64.deb # 64-bit
+$ sudo dpkg -i focus_1.1.0_linux_amd64.deb
 ```
 
 ## Fedora / CentOS
@@ -32,8 +41,8 @@ $ sudo dpkg -i focus_1.0.0_linux_amd64.deb
 Download the appropriate rpm file for your system architecture from the [releases page](https://github.com/ayoisaiah/focus/releases/):
 
 ```bash
-$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.0.0/focus_1.0.0_linux_amd64.rpm # 64-bit
-$ sudo rpm -i focus_1.0.0_linux_amd64.rpm
+$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.1.0/focus_1.1.0_linux_amd64.rpm # 64-bit
+$ sudo rpm -i focus_1.1.0_linux_amd64.rpm
 ```
 
 ## Scoop (Windows)
@@ -51,10 +60,10 @@ Pre-compiled binaries for Linux, Windows, and macOS on the [releases page](https
 
 ```bash
 # download archive
-$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.0.0/focus_1.0.0_linux_amd64.tar.gz
+$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.1.0/focus_1.1.0_linux_amd64.tar.gz
 
 # extract archive
-$ tar -xvzf focus_1.0.0_linux_amd64.tar.gz
+$ tar -xvzf focus_1.1.0_linux_amd64.tar.gz
 
 # make binary executable
 $ chmod +x focus
@@ -67,10 +76,10 @@ $ sudo mv focus /usr/local/bin
 
 ```bash
 # download archive
-$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.0.0/focus_1.0.0_darwin_amd64.tar.gz
+$ curl -LO https://github.com/ayoisaiah/focus/releases/download/v1.1.0/focus_1.1.0_darwin_amd64.tar.gz
 
 # extract archive
-$ tar -xvzf focus_1.0.0_darwin_amd64.tar.gz
+$ tar -xvzf focus_1.1.0_darwin_amd64.tar.gz
 
 # make binary executable
 $ chmod +x focus
@@ -85,10 +94,10 @@ Learn how to add a directory to your `$PATH` in Windows [here](https://www.archi
 
 ```bash
 # download archive
-$ curl.exe -LO https://github.com/ayoisaiah/focus/releases/download/v1.0.0/focus_1.0.0_windows_amd64.tar.gz
+$ curl.exe -LO https://github.com/ayoisaiah/focus/releases/download/v1.1.0/focus_1.1.0_windows_amd64.tar.gz
 
 # extract archive
-$ tar -xvzf focus_1.0.0_windows_amd64.tar.gz
+$ tar -xvzf focus_1.1.0_windows_amd64.tar.gz
 
 # move binary a directory in your path
 $ move focus.exe C:\Users\<user>\.bin
