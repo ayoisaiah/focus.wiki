@@ -1,4 +1,4 @@
-This is the output of `f2 --help`:
+This is the output of `focus --help`:
 
 ```plaintext
 DESCRIPTION
