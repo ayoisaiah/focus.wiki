@@ -6,13 +6,13 @@ DESCRIPTION
     a time management method developed by Francesco Cirillo in the late 1980s.
 
 USAGE
-    focus.exe [COMMAND] [OPTIONS]
+    focus [COMMAND] [OPTIONS]
 
 AUTHOR
     Ayooluwa Isaiah <ayo@freshman.tech>
 
 VERSION
-    v1.1.0
+    v1.2.0
 
 COMMANDS
    resume   Resume a previously interrupted work session
@@ -21,11 +21,14 @@ COMMANDS
 
 
 OPTIONS
-    -w, --work
-        Work duration in minutes (default: 25).
+    -max, --max-sessions
+        The maximum number of work sessions (unlimited by default).
 
     -s, --short-break
         Short break duration in minutes (default: 5).
+
+    -t, --tag
+        Add a tag to a session
 
     -l, --long-break
         Long break duration in minutes (default: 15).
@@ -33,21 +36,21 @@ OPTIONS
     -int, --long-break-interval
         The number of work sessions before a long break (default: 4).
 
-    -max, --max-sessions
-        The maximum number of work sessions (unlimited by default).
-
-     --sound
-        Play ambient sounds continuously during a session. Default options: coffee_shop, fireplace, rain,
-        wind, summer_night, playground.
-
-    -sob, --sound-on-break
-        Play ambient sounds during a break sessions.
+    -w, --work
+        Work duration in minutes (default: 25).
 
     -d, --disable-notifications
         Disable the system notification after a session is completed.
 
      --no-color
         Disable coloured output.
+
+     --sound
+        Play ambient sounds continuously during a session. Default options: coffee_shop, fireplace, rain,
+        wind, summer_night, playground. Disable sound by setting to 'off'
+
+    -sob, --sound-on-break
+        Play ambient sounds during a break sessions.
 
     -h, --help
         show help
